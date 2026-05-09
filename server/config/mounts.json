@@ -1,0 +1,18 @@
+[
+  {
+    "id": "mount_qingyun_deer",
+    "name": "青云鹿",
+    "rarity": "fine",
+    "description": "青云山中常见灵鹿，性温顺，蹄踏松针无声。",
+    "spdBonus": 5,
+    "starter": true
+  },
+  {
+    "id": "mount_yun_he",
+    "name": "云鹤",
+    "rarity": "rare",
+    "description": "驾云之鹤，可载道友越过荒林险滩。",
+    "spdBonus": 12,
+    "starter": false
+  }
+]

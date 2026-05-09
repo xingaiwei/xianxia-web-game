@@ -1,0 +1,29 @@
+[
+  {
+    "sku": "shop_outfit_lingyu",
+    "kind": "outfit",
+    "configId": "outfit_lingyu",
+    "currency": "gem",
+    "price": 380,
+    "description": "云锦织就，丝中嵌灵纹。",
+    "tag": "热销"
+  },
+  {
+    "sku": "shop_mount_yun_he",
+    "kind": "mount",
+    "configId": "mount_yun_he",
+    "currency": "gem",
+    "price": 680,
+    "description": "驾云之鹤，可载道友越过险滩。",
+    "tag": "限量"
+  },
+  {
+    "sku": "shop_pet_yu_xiao_long",
+    "kind": "pet",
+    "configId": "pet_yu_xiao_long",
+    "currency": "gem",
+    "price": 880,
+    "description": "尚未化形的小龙，吐纳间有雷光。",
+    "tag": ""
+  }
+]

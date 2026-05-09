@@ -1,0 +1,9 @@
+[
+  {
+    "id": "village_chief",
+    "name": "村正",
+    "title": "新手村村正",
+    "description": "白须长者，端坐村中议事亭，手中常持一卷竹简。",
+    "questIds": ["MAIN_001_wolf_hunt"]
+  }
+]

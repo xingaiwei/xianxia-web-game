@@ -1,0 +1,47 @@
+[
+  {
+    "id": "potion_qi_minor",
+    "name": "聚气丹",
+    "category": "consumable",
+    "rarity": "common",
+    "stackMax": 99,
+    "description": "服下立时回复少量气血，新晋弟子常备。",
+    "starterQty": 5
+  },
+  {
+    "id": "potion_mana_minor",
+    "name": "凝神散",
+    "category": "consumable",
+    "rarity": "common",
+    "stackMax": 99,
+    "description": "略复灵力，焚香入鼻，神思清明。",
+    "starterQty": 3
+  },
+  {
+    "id": "material_spirit_stone",
+    "name": "下品灵石",
+    "category": "material",
+    "rarity": "fine",
+    "stackMax": 999,
+    "description": "蕴含微薄灵气，修士交易的硬通货。",
+    "starterQty": 10
+  },
+  {
+    "id": "quest_wolf_fang",
+    "name": "野狼獠牙",
+    "category": "quest",
+    "rarity": "common",
+    "stackMax": 99,
+    "description": "村口野狼之牙，村正或许会用得上。",
+    "starterQty": 0
+  },
+  {
+    "id": "equipment_wood_sword",
+    "name": "桃木剑",
+    "category": "equipment",
+    "rarity": "common",
+    "stackMax": 1,
+    "description": "门派初阶弟子之配剑，斩妖驱邪堪堪可用。",
+    "starterQty": 0
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "id": "pet_ling_hu",
+    "name": "灵狐",
+    "rarity": "fine",
+    "description": "灵性温顺的小狐，鸣声清越，每回合衔尾扑敌。",
+    "petDamage": 4,
+    "starter": true
+  },
+  {
+    "id": "pet_yu_xiao_long",
+    "name": "玉小龙",
+    "rarity": "rare",
+    "description": "尚未化形的小龙，吐纳间有雷光，攻势凌厉。",
+    "petDamage": 8,
+    "starter": false
+  }
+]

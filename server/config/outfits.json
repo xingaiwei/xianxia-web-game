@@ -1,0 +1,22 @@
+[
+  {
+    "id": "outfit_qingyi",
+    "name": "青衣弟子袍",
+    "rarity": "common",
+    "description": "新晋弟子统一袍服，朴实无华，针脚匀整。",
+    "atkBonus": 0,
+    "defBonus": 0,
+    "spdBonus": 0,
+    "starter": true
+  },
+  {
+    "id": "outfit_lingyu",
+    "name": "凌玉云锦",
+    "rarity": "rare",
+    "description": "云锦织就，丝中嵌灵纹，行止间隐有玉鸣。",
+    "atkBonus": 2,
+    "defBonus": 1,
+    "spdBonus": 1,
+    "starter": false
+  }
+]

@@ -1,0 +1,15 @@
+node_modules
+dist
+*.log
+.DS_Store
+.env
+.env.local
+server/data/*.db
+server/data/*.db-journal
+server/data/*.db-wal
+server/data/*.db-shm
+
+# macOS Finder 副本（pnpm 在 long Chinese path 下偶发）
+* 2.*
+* 2/
+*\ 2.*

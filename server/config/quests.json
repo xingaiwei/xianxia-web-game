@@ -1,0 +1,34 @@
+[
+  {
+    "id": "MAIN_001_wolf_hunt",
+    "name": "村口的危机",
+    "description": "近日村外野狼成群，已伤及村内小孩。村正请你前去剿灭，以护村中安宁。",
+    "giverNpcId": "village_chief",
+    "submitNpcId": "village_chief",
+    "prerequisites": { "minLevel": 1 },
+    "steps": [
+      {
+        "type": "talk",
+        "npcId": "village_chief",
+        "text": "村正抚须叹息：道友，你来得正好。村外野狼伤了我家小孙儿……还望你出手相助。"
+      },
+      {
+        "type": "kill",
+        "monsterId": "wild_wolf",
+        "count": 5
+      },
+      {
+        "type": "talk",
+        "npcId": "village_chief",
+        "text": "村正含笑作揖：道友果然侠义心肠，请收下这点薄礼。"
+      }
+    ],
+    "rewards": {
+      "exp": 80,
+      "gold": 20,
+      "items": [
+        { "itemId": "potion_qi_minor", "quantity": 3 }
+      ]
+    }
+  }
+]

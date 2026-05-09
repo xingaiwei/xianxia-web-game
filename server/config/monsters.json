@@ -1,0 +1,13 @@
+[
+  {
+    "id": "wild_wolf",
+    "name": "野狼",
+    "level": 1,
+    "hpMax": 35,
+    "atk": 9,
+    "def": 4,
+    "expReward": 24,
+    "goldReward": 8,
+    "description": "潜伏村外林间的孤狼，毛色黯灰，眼有寒光。"
+  }
+]
